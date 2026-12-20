@@ -1,0 +1,10 @@
+# compiled program
+campus
+campus.exe
+*.o
+*.exe
+*.out
+
+# runtime data that contains user passwords and personal requests
+users.txt
+requests.txt
